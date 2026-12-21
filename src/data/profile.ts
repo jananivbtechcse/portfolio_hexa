@@ -1,5 +1,5 @@
 export const profile = {
-  name: "Janani Veerappan",
+  name: "Janani V",
   shortName: "Janani V",
   title: "Fullstack & AI/ML Developer",
   tagline:
