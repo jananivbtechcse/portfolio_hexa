@@ -1,7 +1,7 @@
 export const profile = {
   name: "Janani V",
   shortName: "Janani V",
-  title: "Fullstack & AI/ML Developer",
+  title: ".Net Fullstack & AI/ML Developer",
   tagline:
     "React.js & .NET Core by craft, Python, Flask & Transformer NLP by curiosity — building end-to-end intelligent web applications.",
   synopsis:
